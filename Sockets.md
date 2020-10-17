@@ -22,3 +22,8 @@
 - output: `{ name, message }`, name и message - имя и сообщение отправителя соответственно
 ## `CHAT/SUBSCRIBE_ROOM`
 ## `CHAT/UNSUBSCRIBE_ROOM`
+
+#Lobby
+##`LOBBY/READY_TO_START`
+- data: `{ token }`
+Отвечает сообщением LOBBY/READY_TO_START всем пользователям в команде только в том случае, когда вся команда готова к старту.
