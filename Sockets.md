@@ -30,3 +30,8 @@
 - output: `{ }` 
 
 Отвечает сообщением `LOBBY/READY_TO_START` всем пользователям в команде только в том случае, когда **вся команда** готова к старту.
+
+## `LOBBY/TEAM_LIST`
+Получить актуальный список команд
+- data `{ token }`
+- output: `{ teamId, name, players, isPrivate, playingTime }`, где `teamId` - id создателя комнаты, `name` - название комнаты, `players[{}]` - массив из объектов `{ id, name, readyToStart }`, `isPrivate` - приватная ли комната, `created` - время создания комнаты, `playingTime` - время игры
