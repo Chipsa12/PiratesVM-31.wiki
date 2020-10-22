@@ -34,4 +34,4 @@
 ## `LOBBY/TEAM_LIST`
 Получить актуальный список команд
 - data `{ token }`
-- output: `{ teamId, name, players, isPrivate, playingTime }`, где `teamId` - id создателя комнаты, `name` - название комнаты, `players[{}]` - массив из объектов `{ id, name, readyToStart }`, `isPrivate` - приватная ли комната, `created` - время создания комнаты, `playingTime` - время игры
+- output: `{ roomId, ownerId, name, players, isPrivate, playingTime }`, где `roomId` - id комнаты, `ownerId` - id создателя комнаты, `name` - название комнаты, `players[{}]` - массив из объектов `{ id, name, readyToStart }`, `isPrivate` - приватная ли комната, `playingTime` - время игры
